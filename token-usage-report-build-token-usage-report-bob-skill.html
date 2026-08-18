@@ -1,0 +1,208 @@
+
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Token Usage Report</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #1f2328;
+    background: #ffffff;
+    padding: 24px 16px 40px;
+  }
+  .container { max-width: 760px; margin: 0 auto; }
+
+  .report-header { border-bottom: 2px solid #e5e7eb; padding-bottom: 16px; margin-bottom: 24px; }
+  .report-header h1 { font-size: 20px; font-weight: 700; color: #1f2328; }
+  .report-header .meta { font-size: 12px; color: #57606a; margin-top: 4px; }
+
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 28px; }
+  .card { background: #f7f8fa; border: 1px solid #e5e7eb; border-radius: 6px; padding: 14px 12px; text-align: center; }
+  .card .card-value { font-size: 22px; font-weight: 700; color: #1f2328; }
+  .card .card-label { font-size: 11px; color: #57606a; margin-top: 4px; text-transform: uppercase; letter-spacing: 0.04em; }
+  .card.accent .card-value { color: #3b82d4; }
+  .card.time .card-value { color: #7c5cd8; }
+
+  .badge-row { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .badge { display: inline-block; padding: 6px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; color: #ffffff; letter-spacing: 0.02em; }
+  .badge-desc { font-size: 13px; color: #57606a; }
+
+  .notice {
+    background: #fff8e1;
+    border: 1px solid #f0c040;
+    border-radius: 6px;
+    padding: 12px 14px;
+    font-size: 13px;
+    color: #5c4a00;
+    margin-bottom: 24px;
+  }
+  .notice strong { color: #3d3000; }
+
+  .section-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #57606a; margin-bottom: 12px; }
+
+  .chart { margin-bottom: 28px; }
+  .bar-row { margin-bottom: 14px; }
+  .bar-row .bar-label { font-size: 12px; color: #57606a; margin-bottom: 4px; display: flex; justify-content: space-between; }
+  .bar-track { background: #e5e7eb; border-radius: 4px; height: 22px; width: 100%; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 4px; }
+  .bar-fill.actual { background: #3b82d4; width: 100%; }
+  .bar-fill.traditional { background: #d0d7de; width: 16%; }
+  .bar-fill.effort { background: #7c5cd8; width: 100%; }
+
+  table { width: 100%; border-collapse: collapse; margin-bottom: 28px; font-size: 13px; }
+  th { text-align: left; padding: 8px 10px; background: #f7f8fa; border: 1px solid #e5e7eb; font-weight: 600; color: #1f2328; }
+  td { padding: 8px 10px; border: 1px solid #e5e7eb; color: #1f2328; vertical-align: top; }
+  tr:nth-child(even) td { background: #f7f8fa; }
+  .hl-blue { font-weight: 700; color: #3b82d4; }
+  .hl-purple { font-weight: 700; color: #7c5cd8; }
+  .hl-amber { font-weight: 700; color: #b08800; }
+  td.na { color: #adb5bd; font-style: italic; }
+
+  .deliverables-table td:first-child { font-weight: 600; }
+  .deliverables-table .total-row td { background: #f0f6ff; font-weight: 700; border-top: 2px solid #3b82d4; }
+
+  .footnote { font-size: 11px; color: #57606a; border-top: 1px solid #e5e7eb; padding-top: 12px; margin-bottom: 16px; }
+  .bob-footer { text-align: center; font-size: 11px; color: #adb5bd; border-top: 1px solid #e5e7eb; padding-top: 14px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  
+  <div class="report-header">
+    <h1>Token Usage Report</h1>
+    <div class="meta">
+      Session: <strong>Build token-usage-report Bob skill</strong>  · 
+      Generated: 2026-08-18T07:23:10Z
+    </div>
+  </div>
+
+  
+  <div class="cards">
+    <div class="card accent">
+      <div class="card-value">203,000</div>
+      <div class="card-label">Total Tokens Used</div>
+    </div>
+    <div class="card">
+      <div class="card-value">203</div>
+      <div class="card-label">Bobcoin Estimate</div>
+    </div>
+    <div class="card time">
+      <div class="card-value">~270</div>
+      <div class="card-label">Est. Manual Minutes</div>
+    </div>
+    <div class="card">
+      <div class="card-value">4</div>
+      <div class="card-label">Files Delivered</div>
+    </div>
+  </div>
+
+  
+  <div class="notice">
+    <strong>Benchmark note:</strong> The auto-detected task type is <em>Create AEM Component</em> (the primary example discussed in this session), but the actual work performed was <strong>designing and building a complete multi-file Bob skill from scratch</strong> — a task type not yet in the benchmark library. The bar chart below shows actual token usage vs. the AEM Component proxy benchmark for reference. The deliverables table gives the more meaningful comparison.
+  </div>
+
+  
+  <div class="badge-row">
+    <span class="badge" style="background:#b08800">Proxy Benchmark Only</span>
+    <span class="badge-desc">Full benchmark requires a "Build Bob Skill" task entry — not yet in the library.</span>
+  </div>
+
+  
+  <div class="section-title">Token Usage — Actual vs. Proxy Benchmark</div>
+  <div class="chart">
+    <div class="bar-row">
+      <div class="bar-label">
+        <span>Bob — This Session (Actual)</span>
+        <span>203,000 tokens</span>
+      </div>
+      <div class="bar-track"><div class="bar-fill actual"></div></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">
+        <span>Create AEM Component (Proxy Benchmark)</span>
+        <span>32,000 tokens</span>
+      </div>
+      <div class="bar-track"><div class="bar-fill traditional"></div></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">
+        <span>Estimated Manual Effort (5 deliverables × avg)</span>
+        <span>~270 min → approx 200,000+ tokens equivalent</span>
+      </div>
+      <div class="bar-track"><div class="bar-fill effort"></div></div>
+    </div>
+  </div>
+
+  
+  <div class="section-title">Token Consumption</div>
+  <table>
+    <thead>
+      <tr><th>Metric</th><th>Value</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Input Tokens</td><td class="hl-blue">185,000</td></tr>
+      <tr><td>Output Tokens</td><td class="hl-blue">18,000</td></tr>
+      <tr><td>Total Tokens Used</td><td class="hl-blue">203,000</td></tr>
+      <tr><td>Bobcoin Estimate</td><td>~203 Bobcoins</td></tr>
+      <tr><td>Proxy Benchmark (AEM Component)</td><td class="na">32,000 tokens — not representative</td></tr>
+    </tbody>
+  </table>
+
+  
+  <div class="section-title">What Was Delivered in This Session</div>
+  <table class="deliverables-table">
+    <thead>
+      <tr><th>Deliverable</th><th>Description</th><th>Est. Manual Effort</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Plan document</td>
+        <td>4 sub-tasks, design decisions, file layout, sharing strategy</td>
+        <td class="hl-amber">~30 min</td>
+      </tr>
+      <tr>
+        <td>benchmarks.json</td>
+        <td>14 task benchmarks (6 AEM + 8 generic) with keywords, estimates, notes</td>
+        <td class="hl-amber">~45 min</td>
+      </tr>
+      <tr>
+        <td>generate-report.js</td>
+        <td>Node.js CLI script — arg parsing, validation, computation, JSON output</td>
+        <td class="hl-amber">~60 min</td>
+      </tr>
+      <tr>
+        <td>SKILL.md</td>
+        <td>6-step skill workflow + full self-contained HTML template (266 lines)</td>
+        <td class="hl-amber">~90 min</td>
+      </tr>
+      <tr>
+        <td>README.md</td>
+        <td>Install guide, 5 test scenarios, benchmark schema, customisation docs</td>
+        <td class="hl-amber">~30 min</td>
+      </tr>
+      <tr>
+        <td>Global install + 3 test runs</td>
+        <td>Copied to ~/.bob/skills/, validated all test cases pass</td>
+        <td class="hl-amber">~15 min</td>
+      </tr>
+      <tr class="total-row">
+        <td colspan="2">Estimated total manual effort</td>
+        <td class="hl-purple">~270 min (4.5 hrs)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  
+  <div class="footnote">
+    <strong>Token estimate methodology:</strong> Input tokens include the full context window each turn (system prompt, tool definitions, conversation history, file reads, tool outputs). Output tokens are all of Bob's replies. Bobcoin estimate is illustrative at 1 Bobcoin ≈ 1,000 tokens. The "Est. Manual Effort" column reflects the time a developer would realistically spend planning, researching, writing, and testing the equivalent deliverable without AI assistance.
+  </div>
+
+</div>
+<div class="bob-footer">Made with IBM Bob</div>
+</body>
+</html>

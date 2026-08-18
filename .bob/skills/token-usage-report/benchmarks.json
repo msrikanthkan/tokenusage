@@ -1,0 +1,141 @@
+{
+  "version": "1.0.0",
+  "description": "Benchmark library for token-usage-report skill. Each entry represents the estimated token cost a developer would consume doing the same task manually (research, Stack Overflow, copy-paste, trial-and-error, writing).",
+  "tasks": [
+    {
+      "id": "create-aem-component",
+      "label": "Create AEM Component",
+      "description": "Scaffold a new AEM component including HTL template, component dialog, clientlib, and Sling model backing bean.",
+      "keywords": ["aem component", "htl", "sightly", "clientlib", "component dialog", "cq:component", ".content.xml", "jcr:primaryType"],
+      "traditionalTokenEstimate": 32000,
+      "traditionalTimeMinutes": 90,
+      "notes": "Includes time to look up HTL syntax, AEM component structure docs, dialog node types, and clientlib setup."
+    },
+    {
+      "id": "create-aem-page-template",
+      "label": "Create AEM Page Template",
+      "description": "Create an editable AEM page template with structure, initial content, and policies.",
+      "keywords": ["aem template", "editable template", "page template", "cq:template", "structure node", "template policy", "conf/", "settings/wcm/templates"],
+      "traditionalTokenEstimate": 28000,
+      "traditionalTimeMinutes": 75,
+      "notes": "Includes researching editable vs static templates, node structure, policy configuration."
+    },
+    {
+      "id": "create-aem-dialog",
+      "label": "Create AEM Component Dialog",
+      "description": "Build a Touch UI dialog with fields, tabs, and validation for an AEM component.",
+      "keywords": ["aem dialog", "touch ui dialog", "granite ui", "coral ui", "dialog.xml", "cq:dialog", "multifield", "pathfield", "textfield"],
+      "traditionalTokenEstimate": 18000,
+      "traditionalTimeMinutes": 45,
+      "notes": "Includes Granite UI widget lookup, node type references, and validation patterns."
+    },
+    {
+      "id": "create-sling-model",
+      "label": "Create Sling Model",
+      "description": "Write a Sling Model Java class with injections, adaptables, and optional OSGi service wiring.",
+      "keywords": ["sling model", "@model", "@inject", "@valuemapvalue", "@osgiservice", "@selftype", "adaptables", "slingmodels"],
+      "traditionalTokenEstimate": 22000,
+      "traditionalTimeMinutes": 60,
+      "notes": "Includes annotation lookup, adaptable patterns, injection strategies, and unit test setup."
+    },
+    {
+      "id": "create-osgi-config",
+      "label": "Create OSGi Configuration",
+      "description": "Define an OSGi configuration interface and wire it to a service or component.",
+      "keywords": ["osgi config", "@objectclassdefinition", "@attributedefinition", "@activate", "@modified", "osgi service", "runmode config", "config.author", "config.publish"],
+      "traditionalTokenEstimate": 15000,
+      "traditionalTimeMinutes": 40,
+      "notes": "Includes OSGi DS annotations, config factory patterns, and runmode-specific configs."
+    },
+    {
+      "id": "write-aem-unit-test",
+      "label": "Write AEM Unit Tests",
+      "description": "Write JUnit tests for Sling models or OSGi services using AemContext or Mockito.",
+      "keywords": ["aemcontext", "aem unit test", "sling test", "wcdm mocks", "junitrunner", "aemcontext junit", "mockito aem"],
+      "traditionalTokenEstimate": 20000,
+      "traditionalTimeMinutes": 55,
+      "notes": "Includes wcm.io testing docs, AemContext setup, resource resolver mocking."
+    },
+    {
+      "id": "create-rest-api-endpoint",
+      "label": "Create REST API Endpoint",
+      "description": "Implement a new REST API endpoint with request handling, validation, and response mapping.",
+      "keywords": ["rest api", "api endpoint", "controller", "requestmapping", "getmapping", "postmapping", "restcontroller", "express route", "fastapi", "flask route"],
+      "traditionalTokenEstimate": 25000,
+      "traditionalTimeMinutes": 70,
+      "notes": "Includes framework docs, validation patterns, error response standards, and OpenAPI spec writing."
+    },
+    {
+      "id": "write-unit-tests",
+      "label": "Write Unit Tests",
+      "description": "Write a unit test suite for a class or module covering happy path and edge cases.",
+      "keywords": ["unit test", "jest test", "junit test", "pytest", "mocha", "describe block", "it block", "test case", "mock function", "spy on"],
+      "traditionalTokenEstimate": 18000,
+      "traditionalTimeMinutes": 50,
+      "notes": "Includes test framework setup, mock library lookups, and assertion patterns."
+    },
+    {
+      "id": "refactor-code",
+      "label": "Refactor Code",
+      "description": "Restructure existing code for improved readability, maintainability, or performance without changing behaviour.",
+      "keywords": ["refactor", "clean up", "extract method", "rename variable", "simplify", "reduce complexity", "dead code", "code smell"],
+      "traditionalTokenEstimate": 20000,
+      "traditionalTimeMinutes": 60,
+      "notes": "Includes understanding existing code, identifying patterns, and manual rename/extract operations."
+    },
+    {
+      "id": "code-review",
+      "label": "Code Review",
+      "description": "Review a pull request or code change for bugs, security, style, and best practices.",
+      "keywords": ["code review", "pull request", "pr review", "review changes", "check for bugs", "security review", "best practices review"],
+      "traditionalTokenEstimate": 14000,
+      "traditionalTimeMinutes": 40,
+      "notes": "Includes manually reading diff, cross-referencing docs, and writing review comments."
+    },
+    {
+      "id": "debug-issue",
+      "label": "Debug Issue",
+      "description": "Investigate and fix a bug, including root-cause analysis and verification.",
+      "keywords": ["debug", "fix bug", "investigate issue", "root cause", "stack trace", "null pointer", "exception", "error log", "reproduce bug"],
+      "traditionalTokenEstimate": 30000,
+      "traditionalTimeMinutes": 90,
+      "notes": "Includes log analysis, Stack Overflow research, trial-and-error, and regression check."
+    },
+    {
+      "id": "write-documentation",
+      "label": "Write Documentation",
+      "description": "Author technical documentation such as README, API docs, architecture notes, or inline comments.",
+      "keywords": ["write docs", "readme", "documentation", "api docs", "javadoc", "jsdoc", "architecture doc", "confluence page", "technical spec"],
+      "traditionalTokenEstimate": 16000,
+      "traditionalTimeMinutes": 45,
+      "notes": "Includes researching what to document, writing, formatting, and reviewing for accuracy."
+    },
+    {
+      "id": "create-ci-pipeline",
+      "label": "Create CI/CD Pipeline",
+      "description": "Define a CI/CD pipeline configuration for build, test, and deployment automation.",
+      "keywords": ["ci pipeline", "cd pipeline", "github actions", "jenkins pipeline", "azure devops", "gitlab ci", "workflow yaml", "build pipeline", "deploy pipeline"],
+      "traditionalTokenEstimate": 26000,
+      "traditionalTimeMinutes": 75,
+      "notes": "Includes CI platform docs, YAML syntax lookups, secrets configuration, and runner setup."
+    },
+    {
+      "id": "build-bob-skill",
+      "label": "Build a Bob Skill",
+      "description": "Design, implement, and validate a custom Bob skill including SKILL.md, supporting scripts, benchmark data, and documentation.",
+      "keywords": ["bob skill", "skill.md", "create skill", "build skill", "write skill", "new skill", "custom skill", "token-usage-report", "generate-report"],
+      "traditionalTokenEstimate": 180000,
+      "traditionalTimeMinutes": 270,
+      "notes": "Includes planning the workflow, writing procedural instructions, authoring supporting scripts, defining benchmarks, writing documentation, and manual testing. Equivalent to ~4.5 hours of focused developer work."
+    },
+    {
+      "id": "database-schema-design",
+      "label": "Database Schema Design",
+      "description": "Design and implement a database schema including tables, relationships, indexes, and migrations.",
+      "keywords": ["database schema", "db schema", "create table", "migration", "entity relationship", "foreign key", "index", "liquibase", "flyway", "typeorm entity"],
+      "traditionalTokenEstimate": 24000,
+      "traditionalTimeMinutes": 65,
+      "notes": "Includes ER diagram planning, normalisation research, migration tooling docs, and query optimisation."
+    }
+  ]
+}
